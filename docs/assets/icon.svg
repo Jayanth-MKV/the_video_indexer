@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">The Video Indexer icon</title>
+  <desc id="desc">A film frame inspected through a search lens.</desc>
+  <rect x="12" y="12" width="232" height="232" rx="54" fill="#DDE5D4" stroke="#182019" stroke-width="8"/>
+  <rect x="46" y="54" width="164" height="126" rx="14" fill="none" stroke="#182019" stroke-width="9"/>
+  <path d="M72 54v24M106 54v24M150 54v24M184 54v24M72 156v24M106 156v24M150 156v24M184 156v24" stroke="#182019" stroke-width="8"/>
+  <circle cx="120" cy="116" r="34" fill="#DDE5D4" stroke="#182019" stroke-width="9"/>
+  <path d="M145 141l38 38" stroke="#182019" stroke-width="13" stroke-linecap="round"/>
+  <path d="M108 100l28 16-28 16Z" fill="#182019"/>
+</svg>
