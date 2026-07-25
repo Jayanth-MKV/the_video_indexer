@@ -33,6 +33,8 @@ Current runnable work focuses on image metadata and Qwen3-VL research. The video
 
 > **Status:** Research sandbox. The image-metadata utilities and Qwen3-VL research notes are usable experiments; the `video-analysis` and `audio-analysis` packages are currently scaffolds, not finished indexers.
 
+The research direction can expand through new media modalities and retrieval experiments; every addition should retain an explicit status so exploratory work is not mistaken for a finished indexing product.
+
 ## Research goal
 
 The project is exploring a media-indexing pipeline that can eventually answer questions such as:
