@@ -1,52 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="720" viewBox="0 0 1400 720" role="img" aria-labelledby="title desc">
-  <title id="title">The Video Indexer research pipeline</title>
-  <desc id="desc">A film-strip pipeline distinguishes current experiments from planned indexing and timestamp retrieval stages.</desc>
-  <rect width="1400" height="720" fill="#F5F6F1"/>
-  <rect x="28" y="28" width="1344" height="664" fill="none" stroke="#121713" stroke-width="2"/>
-  <text x="68" y="78" fill="#66735F" font-family="Courier New, monospace" font-size="14" font-weight="700" letter-spacing="2.5">THE VIDEO INDEXER / STORYBOARD 01</text>
-  <text x="68" y="142" fill="#121713" font-family="Georgia, Times New Roman, serif" font-size="50" font-weight="700">A media index built frame by frame.</text>
-  <text x="1332" y="136" fill="#66735F" font-family="Courier New, monospace" font-size="13" text-anchor="end">CURRENT → RESEARCH → PLANNED</text>
-  <line x1="68" y1="174" x2="1332" y2="174" stroke="#CFD6C9" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">The Video Indexer research architecture</title>
+  <desc id="desc">Media collections feed current metadata extraction and vision research. Dashed paths show planned media records and moment retrieval stages.</desc>
+  <defs>
+    <marker id="solid-arrow" markerWidth="10" markerHeight="10" refX="8.5" refY="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#778173"/></marker>
+    <marker id="planned-arrow" markerWidth="10" markerHeight="10" refX="8.5" refY="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#9AA590"/></marker>
+    <filter id="card-shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#121713" flood-opacity=".14"/></filter>
+    <!-- Canonical Lucide icons (ISC), reused as one 24 × 24 SVG symbol system. -->
+    <symbol id="lucide-files" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2h-4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8"/><path d="M16.706 2.706A2.4 2.4 0 0 0 15 2v5a1 1 0 0 0 1 1h5a2.4 2.4 0 0 0-.706-1.706z"/><path d="M5 7a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h8a2 2 0 0 0 1.732-1"/></symbol>
+    <symbol id="lucide-file-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 12.5 8 15l2 2.5"/><path d="m14 12.5 2 2.5-2 2.5"/></symbol>
+    <symbol id="lucide-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></symbol>
+    <symbol id="lucide-database" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></symbol>
+  </defs>
 
-  <rect x="68" y="226" width="1264" height="286" fill="#121713"/>
-  <g fill="#F5F6F1">
-    <rect x="88" y="242" width="28" height="20"/><rect x="152" y="242" width="28" height="20"/><rect x="216" y="242" width="28" height="20"/><rect x="280" y="242" width="28" height="20"/><rect x="344" y="242" width="28" height="20"/><rect x="408" y="242" width="28" height="20"/><rect x="472" y="242" width="28" height="20"/><rect x="536" y="242" width="28" height="20"/><rect x="600" y="242" width="28" height="20"/><rect x="664" y="242" width="28" height="20"/><rect x="728" y="242" width="28" height="20"/><rect x="792" y="242" width="28" height="20"/><rect x="856" y="242" width="28" height="20"/><rect x="920" y="242" width="28" height="20"/><rect x="984" y="242" width="28" height="20"/><rect x="1048" y="242" width="28" height="20"/><rect x="1112" y="242" width="28" height="20"/><rect x="1176" y="242" width="28" height="20"/><rect x="1240" y="242" width="28" height="20"/><rect x="1304" y="242" width="8" height="20"/>
-    <rect x="88" y="476" width="28" height="20"/><rect x="152" y="476" width="28" height="20"/><rect x="216" y="476" width="28" height="20"/><rect x="280" y="476" width="28" height="20"/><rect x="344" y="476" width="28" height="20"/><rect x="408" y="476" width="28" height="20"/><rect x="472" y="476" width="28" height="20"/><rect x="536" y="476" width="28" height="20"/><rect x="600" y="476" width="28" height="20"/><rect x="664" y="476" width="28" height="20"/><rect x="728" y="476" width="28" height="20"/><rect x="792" y="476" width="28" height="20"/><rect x="856" y="476" width="28" height="20"/><rect x="920" y="476" width="28" height="20"/><rect x="984" y="476" width="28" height="20"/><rect x="1048" y="476" width="28" height="20"/><rect x="1112" y="476" width="28" height="20"/><rect x="1176" y="476" width="28" height="20"/><rect x="1240" y="476" width="28" height="20"/><rect x="1304" y="476" width="8" height="20"/>
+  <rect width="1600" height="1000" fill="#FFFFFF"/>
+  <rect x="20" y="20" width="1560" height="960" rx="20" fill="none" stroke="#DCE3D7" stroke-width="2"/>
+
+  <text x="800" y="110" text-anchor="middle" fill="#121713" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="62" font-weight="800" letter-spacing="-2">The Video Indexer Architecture</text>
+  <text x="800" y="150" text-anchor="middle" fill="#66735F" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="20">Evidence-led experiments toward searchable multimodal media.</text>
+
+  <rect x="210" y="202" width="1130" height="720" rx="16" fill="#F5F6F1" stroke="#CBD5C5" stroke-width="2"/>
+  <text x="240" y="244" fill="#30372D" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="25" font-weight="700">Research workspace</text>
+
+  <rect x="265" y="292" width="555" height="550" rx="16" fill="#EDF2E9"/>
+  <use xlink:href="#lucide-search" x="305" y="322" width="40" height="40" color="#66735F"/>
+  <text x="359" y="348" fill="#56644F" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="31" font-weight="800">Current evidence</text>
+  <text x="359" y="378" fill="#66735F" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17">Runnable metadata work and active vision research</text>
+
+  <text x="55" y="564" fill="#30372D" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Media collections</text>
+  <rect x="55" y="584" width="145" height="116" rx="12" fill="#FFFFFF" filter="url(#card-shadow)"/>
+  <use xlink:href="#lucide-files" x="101" y="616" width="54" height="54" color="#52644C"/>
+
+  <text x="305" y="438" fill="#66735F" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="800" letter-spacing="1">RUNNABLE</text>
+  <rect x="305" y="458" width="350" height="124" rx="12" fill="#FFFFFF" filter="url(#card-shadow)"/>
+  <use xlink:href="#lucide-file-code" x="333" y="493" width="48" height="48" color="#52644C"/>
+  <text x="402" y="512" fill="#20271D" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="21" font-weight="800">Metadata extraction</text>
+  <text x="402" y="541" fill="#65725F" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15">EXIF + container records</text>
+
+  <text x="305" y="648" fill="#66735F" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="800" letter-spacing="1">RESEARCH</text>
+  <rect x="305" y="668" width="350" height="124" rx="12" fill="#FFFFFF" filter="url(#card-shadow)"/>
+  <use xlink:href="#lucide-search" x="333" y="703" width="48" height="48" color="#52644C"/>
+  <text x="402" y="722" fill="#20271D" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="21" font-weight="800">Vision study</text>
+  <text x="402" y="751" fill="#65725F" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15">Qwen3-VL notes + notebooks</text>
+
+  <text x="960" y="438" fill="#7D8B75" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="800" letter-spacing="1">PLANNED</text>
+  <rect x="960" y="458" width="300" height="124" rx="12" fill="#FBFCF9" stroke="#9AA590" stroke-width="3" stroke-dasharray="10 8"/>
+  <use xlink:href="#lucide-database" x="992" y="493" width="48" height="48" color="#7A8972"/>
+  <text x="1060" y="512" fill="#30372D" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="21" font-weight="800">Media record</text>
+  <text x="1060" y="541" fill="#687561" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15">normalised evidence</text>
+
+  <text x="960" y="648" fill="#7D8B75" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="800" letter-spacing="1">PLANNED</text>
+  <rect x="960" y="668" width="300" height="124" rx="12" fill="#FBFCF9" stroke="#9AA590" stroke-width="3" stroke-dasharray="10 8"/>
+  <use xlink:href="#lucide-search" x="992" y="703" width="48" height="48" color="#7A8972"/>
+  <text x="1060" y="722" fill="#30372D" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="21" font-weight="800">Moment retrieval</text>
+  <text x="1060" y="751" fill="#687561" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15">searchable timestamps</text>
+
+  <g fill="none" stroke="#778173" stroke-width="3" marker-end="url(#solid-arrow)">
+    <path d="M200 620h45v-100h60"/>
+    <path d="M200 664h45v66h60"/>
+  </g>
+  <g fill="none" stroke="#9AA590" stroke-width="3" stroke-dasharray="10 8" marker-end="url(#planned-arrow)">
+    <path d="M655 520h305"/>
+    <path d="M655 730h70v-172h235"/>
+    <path d="M1088 582v86"/>
   </g>
 
-  <g font-family="Arial, Helvetica, sans-serif">
-    <rect x="96" y="288" width="202" height="154" fill="#F5F6F1"/>
-    <text x="197" y="333" fill="#121713" font-size="22" font-weight="700" text-anchor="middle">Media files</text>
-    <text x="197" y="369" fill="#66735F" font-family="Courier New, monospace" font-size="12" text-anchor="middle">VIDEO · IMAGE · AUDIO</text>
-    <path d="M176 390l42 24-42 24Z" fill="#121713"/>
-
-    <rect x="330" y="288" width="202" height="154" fill="#DDE3D7"/>
-    <text x="431" y="333" fill="#121713" font-size="22" font-weight="700" text-anchor="middle">Metadata</text>
-    <text x="431" y="369" fill="#66735F" font-family="Courier New, monospace" font-size="12" text-anchor="middle">CURRENT · RUNNABLE</text>
-    <text x="431" y="411" fill="#121713" font-family="Georgia, Times New Roman, serif" font-size="18" text-anchor="middle">EXIF + records</text>
-
-    <rect x="564" y="288" width="202" height="154" fill="#F5F6F1" stroke="#66735F" stroke-width="3"/>
-    <text x="665" y="333" fill="#121713" font-size="22" font-weight="700" text-anchor="middle">Vision study</text>
-    <text x="665" y="369" fill="#66735F" font-family="Courier New, monospace" font-size="12" text-anchor="middle">QWEN3-VL · RESEARCH</text>
-    <text x="665" y="411" fill="#121713" font-family="Georgia, Times New Roman, serif" font-size="18" text-anchor="middle">notes + notebooks</text>
-
-    <rect x="798" y="288" width="202" height="154" fill="#F5F6F1" stroke="#66735F" stroke-width="3" stroke-dasharray="9 7"/>
-    <text x="899" y="333" fill="#121713" font-size="22" font-weight="700" text-anchor="middle">Media record</text>
-    <text x="899" y="369" fill="#66735F" font-family="Courier New, monospace" font-size="12" text-anchor="middle">PLANNED · NORMALIZED</text>
-    <text x="899" y="411" fill="#121713" font-family="Georgia, Times New Roman, serif" font-size="18" text-anchor="middle">evidence + vectors</text>
-
-    <rect x="1032" y="288" width="272" height="154" fill="#F5F6F1" stroke="#66735F" stroke-width="3" stroke-dasharray="9 7"/>
-    <text x="1168" y="333" fill="#121713" font-size="22" font-weight="700" text-anchor="middle">Moment retrieval</text>
-    <text x="1168" y="369" fill="#66735F" font-family="Courier New, monospace" font-size="12" text-anchor="middle">PLANNED · SEARCH INDEX</text>
-    <text x="1168" y="411" fill="#121713" font-family="Georgia, Times New Roman, serif" font-size="18" text-anchor="middle">ranked timestamps</text>
+  <g fill="#66735F" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="700">
+    <text x="265" y="880">Solid</text><text x="316" y="880" font-weight="400">current / research evidence</text>
+    <text x="605" y="880">Dashed</text><text x="674" y="880" font-weight="400">planned indexing stage</text>
   </g>
-
-  <g fill="#F5F6F1"><path d="M330 365l-14-9v18Z"/><path d="M564 365l-14-9v18Z"/><path d="M798 365l-14-9v18Z"/><path d="M1032 365l-14-9v18Z"/></g>
-  <text x="68" y="568" fill="#66735F" font-family="Courier New, monospace" font-size="13" font-weight="700" letter-spacing="1.5">LEGEND</text>
-  <rect x="68" y="592" width="24" height="18" fill="#DDE3D7"/>
-  <text x="106" y="606" fill="#121713" font-family="Courier New, monospace" font-size="13">CURRENT / RESEARCH</text>
-  <rect x="330" y="592" width="24" height="18" fill="none" stroke="#66735F" stroke-width="2" stroke-dasharray="6 4"/>
-  <text x="368" y="606" fill="#121713" font-family="Courier New, monospace" font-size="13">PLANNED SYSTEM STAGE</text>
-  <text x="1332" y="606" fill="#66735F" font-family="Courier New, monospace" font-size="13" text-anchor="end">REPRODUCIBLE · SOURCE-GROUNDED</text>
-  <text x="68" y="658" fill="#121713" font-family="Georgia, Times New Roman, serif" font-size="20" font-style="italic">Search is only as trustworthy as the evidence kept beside each result.</text>
+  <path d="M265 902h56" fill="none" stroke="#778173" stroke-width="3" marker-end="url(#solid-arrow)"/>
+  <path d="M605 902h56" fill="none" stroke="#9AA590" stroke-width="3" stroke-dasharray="10 8" marker-end="url(#planned-arrow)"/>
 </svg>

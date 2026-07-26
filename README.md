@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/assets/readme-cover.svg" width="92%" alt="The Video Indexer paperback cover: research toward searchable multimodal media">
+  <img src="docs/assets/readme-pipeline.svg" width="1000" alt="The Video Indexer architecture showing current metadata extraction and vision research feeding planned media records and moment retrieval">
 </p>
 
 ## What is The Video Indexer?
@@ -45,10 +45,6 @@ The project is exploring a media-indexing pipeline that can eventually answer qu
 - What is the smallest useful representation for multimodal retrieval and RAG?
 
 ## Architecture
-
-<p align="center">
-  <img src="docs/assets/readme-pipeline.svg" width="92%" alt="The Video Indexer architecture with solid current experiments and dashed planned indexing stages">
-</p>
 
 Solid paths show runnable or actively documented experiments. Dashed paths show planned indexing stages that still need reproducible implementations.
 
